@@ -1,0 +1,15 @@
+{
+  "name": "denz-skills",
+  "description": "Independent, agent-agnostic skills.",
+  "owner": {
+    "name": "denz-skills contributors"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "name": "adhd",
+      "source": "./plugins/adhd",
+      "description": "Short, answer-first replies: the answer, then why, or where you're wrong. Type `more` for detail, `stop adhd` to turn it off."
+    }
+  ]
+}

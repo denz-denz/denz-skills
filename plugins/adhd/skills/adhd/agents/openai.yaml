@@ -1,0 +1,7 @@
+interface:
+  display_name: "adhd"
+  short_description: "Very short answers until you say stop adhd"
+  default_prompt: "Use $adhd for the rest of this session."
+
+policy:
+  allow_implicit_invocation: false
